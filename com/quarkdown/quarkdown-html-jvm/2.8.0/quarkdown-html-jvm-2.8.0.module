@@ -1,0 +1,114 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quarkdown-html/2.8.0/quarkdown-html-2.8.0.module",
+    "group": "com.quarkdown",
+    "module": "quarkdown-html",
+    "version": "2.8.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quarkdown-html-jvm-2.8.0.jar",
+          "url": "quarkdown-html-jvm-2.8.0.jar",
+          "size": 235598,
+          "sha512": "897539555de495e9d6ce17ac8b5dcf422380ef12dd7c673637a2359eb18a54483e7bd2233aeb6b0be8bb14dff362b138b8c95f0326af38740a1ba3c84babc606",
+          "sha256": "eb450955ac37975299efc52205d0394d0aac6804fd47bfb77927c76f01e57583",
+          "sha1": "09a8338e776e23b0390916e28fadd3271c66797b",
+          "md5": "002d835d9c9e06229e8eb7d1661fab25"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        },
+        {
+          "group": "com.quarkdown",
+          "module": "quarkdown-core",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "com.quarkdown",
+          "module": "quarkdown-plaintext",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "com.quarkdown",
+          "module": "quarkdown-install-layout-navigator",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-html",
+          "version": {
+            "requires": "0.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quarkdown-html-jvm-2.8.0.jar",
+          "url": "quarkdown-html-jvm-2.8.0.jar",
+          "size": 235598,
+          "sha512": "897539555de495e9d6ce17ac8b5dcf422380ef12dd7c673637a2359eb18a54483e7bd2233aeb6b0be8bb14dff362b138b8c95f0326af38740a1ba3c84babc606",
+          "sha256": "eb450955ac37975299efc52205d0394d0aac6804fd47bfb77927c76f01e57583",
+          "sha1": "09a8338e776e23b0390916e28fadd3271c66797b",
+          "md5": "002d835d9c9e06229e8eb7d1661fab25"
+        }
+      ]
+    }
+  ]
+}

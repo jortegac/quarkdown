@@ -1,0 +1,121 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quarkdown-stdlib/2.8.0/quarkdown-stdlib-2.8.0.module",
+    "group": "com.quarkdown",
+    "module": "quarkdown-stdlib",
+    "version": "2.8.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quarkdown-stdlib-jvm-2.8.0.jar",
+          "url": "quarkdown-stdlib-jvm-2.8.0.jar",
+          "size": 949833,
+          "sha512": "68a4327698fb30f99ac619037ff8cf5d621a250bb502f45947c130bf8557dec4583177152bfe430da6843b3361ace409764c3ba59a2ff707a08657467d91e4c7",
+          "sha256": "54a2d8c3d964cf979dd93d67015157c7d3f6fbf29ffd0ef0fb2c226a49c84e1e",
+          "sha1": "a5b04a4e90f4275aef3d17534e6b760327d493d5",
+          "md5": "2761b1727587e9b543d242ab202f1625"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        },
+        {
+          "group": "com.quarkdown",
+          "module": "quarkdown-core",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "com.quarkdown",
+          "module": "quarkdown-native-library-annotations",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.kodein.emoji",
+          "module": "emoji-kt",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "com.jsoizo",
+          "module": "kotlin-csv",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quarkdown-stdlib-jvm-2.8.0.jar",
+          "url": "quarkdown-stdlib-jvm-2.8.0.jar",
+          "size": 949833,
+          "sha512": "68a4327698fb30f99ac619037ff8cf5d621a250bb502f45947c130bf8557dec4583177152bfe430da6843b3361ace409764c3ba59a2ff707a08657467d91e4c7",
+          "sha256": "54a2d8c3d964cf979dd93d67015157c7d3f6fbf29ffd0ef0fb2c226a49c84e1e",
+          "sha1": "a5b04a4e90f4275aef3d17534e6b760327d493d5",
+          "md5": "2761b1727587e9b543d242ab202f1625"
+        }
+      ]
+    }
+  ]
+}

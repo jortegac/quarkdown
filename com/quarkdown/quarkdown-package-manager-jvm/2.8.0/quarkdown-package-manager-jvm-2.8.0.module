@@ -1,0 +1,107 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../quarkdown-package-manager/2.8.0/quarkdown-package-manager-2.8.0.module",
+    "group": "com.quarkdown",
+    "module": "quarkdown-package-manager",
+    "version": "2.8.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quarkdown-package-manager-jvm-2.8.0.jar",
+          "url": "quarkdown-package-manager-jvm-2.8.0.jar",
+          "size": 118646,
+          "sha512": "d983530a67621fb60be64e32074861cf5ecd935f1dd4fdd0830f320d0eb53b8a2eff13b78fcb3aae820940ab1c31c3b1fd0cdd94093f5d46d8c6186f6c27877c",
+          "sha256": "9023df1708efb0a5db6347ca58f651449fddae7a6888af21f7f9c383377baf28",
+          "sha1": "0d3949b8dfb830f783ccca633783edf1a3de385f",
+          "md5": "5738d9c79e974178fcfea449f5697f18"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        },
+        {
+          "group": "com.quarkdown",
+          "module": "quarkdown-core",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.akuleshov7",
+          "module": "ktoml-core",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "io.github.z4kn4fein",
+          "module": "semver",
+          "version": {
+            "requires": "3.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quarkdown-package-manager-jvm-2.8.0.jar",
+          "url": "quarkdown-package-manager-jvm-2.8.0.jar",
+          "size": 118646,
+          "sha512": "d983530a67621fb60be64e32074861cf5ecd935f1dd4fdd0830f320d0eb53b8a2eff13b78fcb3aae820940ab1c31c3b1fd0cdd94093f5d46d8c6186f6c27877c",
+          "sha256": "9023df1708efb0a5db6347ca58f651449fddae7a6888af21f7f9c383377baf28",
+          "sha1": "0d3949b8dfb830f783ccca633783edf1a3de385f",
+          "md5": "5738d9c79e974178fcfea449f5697f18"
+        }
+      ]
+    }
+  ]
+}
